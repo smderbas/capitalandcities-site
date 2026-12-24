@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capitalandcities.com/sitemap.xml
